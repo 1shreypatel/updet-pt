@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <link rel="icon" href="./assets/img/ChatGPT Image Jul 29, 2025, 03_54_11 PM.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+  <link rel="stylesheet" href="./assets/css/media.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+
+<body>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="btn" aria-label="Back to top">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <div id="loader">
+    <div id="container-loader">
+      <div class="divider" aria-hidden="true"></div>
+      <p class="loading-text" aria-label="Loading">
+        <span class="letter" aria-hidden="true">L</span>
+        <span class="letter" aria-hidden="true">o</span>
+        <span class="letter" aria-hidden="true">a</span>
+        <span class="letter" aria-hidden="true">d</span>
+        <span class="letter" aria-hidden="true">i</span>
+        <span class="letter" aria-hidden="true">n</span>
+        <span class="letter" aria-hidden="true">g</span>
+      </p>
+    </div>
+  </div>
+
+  <header>
+    <div class="header-bk">
+      <div class="container">
+        <div class="row align-items-center justify-content-between">
+          <div class="col-auto">
+            <a href="./index.html">
+              <img src="./assets/img/logo.png" alt="logo">
+            </a>
+          </div>
+          <div class="col d-flex align-items-center justify-content-end">
+            <span class="text-4 me-2">
+              <i class="ri-phone-fill"></i>
+            </span>
+            <span class="number me-3">(+91) 799 080 9816</span>
+            <button class="navbar-toggler me-2" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+              <i class="ri-menu-line"></i>
+            </button>
+            <div class="fullscreen-menu collapse bg-dark" id="menu">
+              <div class="d-flex justify-content-end">
+                <button class="close-menu-btn btn me-2" data-bs-toggle="collapse" data-bs-target="#menu">
+                  ✕
+                </button>
+              </div>
+              <div class="row flex-column justify-content-center align-items-center text-center">
+                <a href="#home" class="menu-link text-decoration-none">
+                  <h2>Home</h2>
+                </a>
+                <a href="#about" class="menu-link text-decoration-none">
+                  <h2>About Me</h2>
+                </a>
+                <a href="#what-i-do" class="menu-link text-decoration-none">
+                  <h2>What I Do</h2>
+                </a>
+                <a href="#resume" class="menu-link text-decoration-none">
+                  <h2>Resume</h2>
+                </a>
+                <a href="#portfolio" class="menu-link text-decoration-none">
+                  <h2>Portfolio</h2>
+                </a>
+                <a href="#faq" class="menu-link text-decoration-none">
+                  <h2>FAQ</h2>
+                </a>
+                <a href="#client-speak" class="menu-link text-decoration-none">
+                  <h2>Client Speak</h2>
+                </a>
+                <a href="#contact" class="menu-link text-decoration-none">
+                  <h2>Contact Me</h2>
+                </a>
+                <div>
+                  <a href="" class="onlin-b text-secondary g-3 fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Twitter"><i class="ri-twitter-fill"></i>
+                  </a>
+                  <a href="" class="onlin-bd text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Facebook"><i class="ri-facebook-circle-fill"></i>
+                  </a>
+                  <a href="" class="onlin-in text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Instagram"><i class="ri-instagram-line"></i>
+                  </a>
+                  <a href="https://github.com/" class="onlin-g text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Github"><i class="ri-github-fill"></i>
+                  </a>
+                  <a href="https://dribbble.com/" class="onlin-d text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Dribbble"><i class="ri-dribbble-fill"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="home">
+    <div class="header-bk">
+      <div class="container py-4">
+        <div class="row flex-wrap-reverse">
+          <div class="col-7">
+            <div class="mt-5">
+              <div class="hero mt-5 pt-5">
+                <h1 class="my-name">HI, I'M A SHREY</h1>
+                <div class="py-3 text-dark">
+                  <div>
+                    <h1 class="display-5 fw-bold">
+                      <span id="typed-text"></span><span class="cursor">|</span>
+                    </h1>
+                  </div>
+                </div>
+                <span class="fs-3 d-inline-block mb-4">based in gujarat,India.</span>
+                <div class="" role="button">
+                  <button class="border-0 py-2 px-sm-5 fs-5 bg-black">
+                    <a href="#portfolio" class="my-work text-white">View My Works </a>
+                  </button>
+
+                  <button class="bg-transparent border-0 text-decoration-underline">
+                    <a href="#footer" class="ms-3 text-black fs-5 me-2 no-underline my-work">Contact Me
+                      <i class="ri-arrow-down-circle-line fs-5"></i></a>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-5">
+            <div>
+              <img src="./assets/img/web-developer.jpg" alt="my img" class="web-img">
+            </div>
+          </div>
+        </div>
+        <div class=" text-center">
+          <a href="#about" class="text-black fs-3 link-offset-2 link-underline link-underline-opacity-0"><i class="ri-arrow-down-line"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container mt-5">
+      <div class="my-4">
+        <div class="text-center mb-4">
+          <span class="fs-5 text-muted bg-success p-1 text-white bg-opacity-75">About Me</span>
+          <h1 class="mt-3 fw-bold">Know Me More</h1>
+        </div>
+      </div>
+      <div class="row justify-content-center mt-5" data-aos="fade-down">
+        <div class="text-start">
+          <h2 class="mb-3 mx-auto d-block">
+            Hi, I'm <span class="ms-2 gradient-underline">Patel Shrey</span>
+          </h2>
+          <div class="row">
+            <div class="col-8">
+              <div class="fs-4">
+                <p>
+                  I’m currently learning full-stack development, and building real-world projects
+                  using HTML,
+                  CSS, JavaScript, Bootstrap.
+                  My goal is to become a creative and problem-solving developer who builds responsive,
+                  user-friendly, and smart web applications.
+                  I believe in learning by doing and I’m improving my skills every single day.
+                </p>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="row justify-content-center align-item-center">
+                <div class="text-center">
+                  <div class="stat-circle">
+                    <h1 class="stat-number">1+</h1>
+                  </div>
+                  <div class="stat-label fs-3">
+                    Years of <span class="fw-bold">Experience</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="row my-5">
+        <div class="col-3">
+          <div>
+            <span class="text-body-secondary fw-bold">Name:</span>
+            <p class="fs-5 fw-bold">Patel Shrey</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div>
+            <span class="text-body-secondary fw-bold">Email:</span>
+            <a href="#" class="email fs-5 fw-bold text-black row ">shrey@gmail.com</a>
+          </div>
+        </div>
+        <div class="col-3">
+          <div>
+            <span class="text-body-secondary fw-bold">Date of birth:</span>
+            <p class="fs-5 fw-bold">28 February,2006</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div>
+            <span class="text-body-secondary fw-bold">From:</span>
+            <p class="fs-5 fw-bold">Surat,Gujarat,India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="what i do">
+    <div class="section-bk">
+      <div class="container">
+        <div class="my-5 ">
+          <div class="text-center mb-4">
+            <span class="fs-5 text-muted bg-success p-1 text-white bg-opacity-75">What I Do?</span>
+            <h1 class="mt-3 fw-bold">How I can help your next project</h1>
+          </div>
+        </div>
+        <div class="mt-4 row">
+          <div class="col-4">
+            <div class="text-center p-5" data-aos="flip-right">
+              <div class="img-fixd ">
+                <img src="./assets/img/illustration.png" alt="Graphic Design logo" width="20%">
+              </div>
+              <div class="mt-2">
+                <h3 class="fw-bold">Graphic Design</h3>
+              </div>
+              <div class="mt-2">
+                <p class="fs-6 fw-bold text-body-secondary">I create clean and minimal designs using
+                  tools like Canva and Figma. I focus on banners, posters, and web UI components with
+                  a modern look.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="text-center p-5" data-aos="flip-right">
+              <div class="img-fixd ">
+                <img src="./assets/img/app-development.png" alt="Web Development logo" width="20%">
+              </div>
+              <div class="mt-2">
+                <h3 class="fw-bold">Web Development</h3>
+              </div>
+              <div class="mt-2">
+                <p class="fs-6 fw-bold text-body-secondary">I build responsive websites using HTML, CSS,
+                  JavaScript, and Bootstrap. I'm learning backend tools like Firebase and Node.js to
+                  become a full-stack developer.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="text-center p-5" data-aos="flip-right">
+              <div class="img-fixd ">
+                <img src="./assets/img/programming.png" alt="web Design logo" width="20%">
+              </div>
+              <div class="mt-2">
+                <h3 class="fw-bold">Web Design</h3>
+              </div>
+              <div class="mt-2">
+                <p class="fs-6 fw-bold text-body-secondary">I design user-friendly layouts that are
+                  mobile-first and clean. I implement UI with animations, hover effects, and modern
+                  typography.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="mb-4 row">
+          <div class="col-4">
+            <div class="text-center p-5" data-aos="flip-right">
+              <div class="img-fixd ">
+                <img src="./assets/img/shopping-online.png" alt="Brand Identity logo" width="20%">
+              </div>
+              <div class="mt-2">
+                <h3 class="fw-bold">Brand Identity</h3>
+              </div>
+              <div class="mt-2">
+                <p class="fs-6 fw-bold text-body-secondary">I help create visual consistency for
+                  personal portfolios and small businesses, including logo mockups and color theme
+                  selection.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="text-center p-5" data-aos="flip-right">
+              <div class="img-fixd ">
+                <img src="./assets/img/monitor.png" alt="Business Analysis logo" width="20%">
+              </div>
+              <div class="mt-2">
+                <h3 class="fw-bold">Business Analysis</h3>
+              </div>
+              <div class="mt-2">
+                <p class="fs-6 fw-bold text-body-secondary">I analyze requirements before building
+                  projects, organize features, and use tools like Notion and Figma to plan clean and
+                  structured layouts.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="text-center p-5" data-aos="flip-right">
+              <div class="img-fixd ">
+                <img src="./assets/img/digital-marketing.png" alt="Digital Marketing logo" width="20%">
+              </div>
+              <div class="mt-2">
+                <h3 class="fw-bold">Digital Marketing</h3>
+              </div>
+              <div class="mt-2">
+                <p class="fs-6 fw-bold text-body-secondary">I'm exploring how SEO, social media
+                  marketing, and Google tools can improve website visibility and traffic for personal
+                  and client projects.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="Resume">
+    <div class="container">
+      <div class="my-5">
+        <div class="text-center my-5">
+          <span class="fs-5 text-muted bg-success p-1 text-white bg-opacity-75">Resume</span>
+          <h1 class="mt-3 fw-bold">A summary of My Resume</h1>
+        </div>
+        <div class="row">
+          <div class="col-6">
+            <h2 class="fs-1 fw-bold">My Education</h2>
+            <div class="mt-4 timeline">
+              <div class="timeline-entry">
+                <h5 class="fw-bold">Diploma in Computer Engineering</h5>
+                <span class="fw-bold">Government Polytechnic, Surat / 2022 - 2025</span>
+                <p class="fs-6 mt-2 fw-bold text-body-secondary">Focused on fundamentals of programming,
+                  and hardware basics. Developed mini projects and learned hands-on computing skills.
+                </p>
+              </div>
+
+              <div class="timeline-entry">
+                <h5 class="fw-bold">Bachelor in Computer Science</h5>
+                <span class="fw-bold">Gujarat Technological University / 2018 - 2021</span>
+                <p class="fs-6 mt-2 fw-bold text-body-secondary">Learned web development, data
+                  structures, DBMS, and participated in hackathons. Built several academic projects
+                  using HTML/CSS/JS.</p>
+              </div>
+
+              <div class="timeline-entry">
+                <h5 class="fw-bold">Currently Learning</h5>
+                <span class="fw-bold">Self-Taught / 2024 - Present</span>
+                <p class="fs-6 mt-2 fw-bold text-body-secondary">Exploring full-stack development
+                  through online platforms. Learning Firebase, responsive design, and authentication
+                  systems.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6">
+            <h2 class="fs-1 fw-bold">My Experience</h2>
+            <div class="mt-4 timeline">
+              <div class="timeline-entry">
+                <h5 class="fw-bold">Web Developer Intern</h5>
+                <span class="fw-bold">CodSoft Technologies / Jan 2024 - Mar 2024</span>
+                <p class="fs-6 mt-2 fw-bold text-body-secondary">Worked on real projects involving
+                  landing page design, form validation, and responsive layouts using HTML, CSS, and
+                  Bootstrap.</p>
+              </div>
+
+              <div class="timeline-entry">
+                <h5 class="fw-bold">Freelance Front-End Developer</h5>
+                <span class="fw-bold">Remote / 2023 - Present</span>
+                <p class="fs-6 mt-2 fw-bold text-body-secondary">Delivered 10+ websites including
+                  portfolios and service pages. Used HTML, CSS, JavaScript, and Firebase for real-time
+                  updates.</p>
+              </div>
+
+              <div class="timeline-entry">
+                <h5 class="fw-bold">Practice Projects</h5>
+                <span class="fw-bold">Self Projects / Ongoing</span>
+                <p class="fs-6 mt-2 fw-bold text-body-secondary">Creating animated login/signup forms,
+                  service websites (Laundry, Shoe Clean, etc.), and exploring backend integration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="my-5">
+          <h2 class="section-title">My Skills</h2>
+          <div class="row">
+            <div class="col-6">
+              <div class="mb-3 mx-auto d-block">
+                <div class="row justify-content-between">
+                  <span class="skill-title">Web Design</span>
+                  <span class="skill-percent">65%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar"></div>
+                </div>
+              </div>
+              <div class="mb-3 mx-auto d-block">
+                <div class="row justify-content-between">
+                  <span class="skill-title">HTML</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar-html-css"></div>
+                </div>
+              </div>
+              <div class="mb-3 mx-auto d-block">
+                <div class="row justify-content-between">
+                  <span class="skill-title">CSS</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar-css"></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="mb-3 mx-auto d-block">
+                <div class="row justify-content-between">
+                  <span class="skill-title">React JS</span>
+                  <span class="skill-percent">50%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar-rjs"></div>
+                </div>
+              </div>
+              <div class="mb-3 mx-auto d-block">
+                <div class="row justify-content-between">
+                  <span class="skill-title">responsive design</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar-rd"></div>
+                </div>
+              </div>
+              <div class="mb-3 mx-auto d-block">
+                <div class="row justify-content-between">
+                  <span class="skill-title">Bootstrap</span>
+                  <span class="skill-percent">99%</span>
+                </div>
+                <div class="progress">
+                  <div class="progress-bar-bs"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="download-btn text-center">
+            <a href="#home" download class="mt-5">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="section-bk">
+      <div class="container">
+        <div class="my-5 ">
+          <div class="text-center mb-4">
+            <span class="fs-5 text-muted bg-success p-1 text-white bg-opacity-75">Portfolio</span>
+            <h1 class="mt-3 fw-bold">Some of my most recent projects</h1>
+          </div>
+          <div>
+            <ul class="d-flex justify-content-center flex-wrap">
+              <li class="d-inline-block me-3">
+                <a href="" class="pb-1 text-black text-decoration-none position-relative fw-bold">All</a>
+              </li>
+              <li class="d-inline-block me-3">
+                <a href="" class="pb-1 text-black text-decoration-none position-relative fw-bold">Detailed</a>
+              </li>
+              <li class="d-inline-block me-3">
+                <a href="" class="pb-1 text-black text-decoration-none position-relative fw-bold">Mockups</a>
+              </li>
+              <li class="d-inline-block me-3">
+                <a href="" class="pb-1 text-black text-decoration-none position-relative fw-bold">YouTube
+                  Videos</a>
+              </li>
+              <li class="d-inline-block me-3">
+                <a href="" class="pb-1 text-black text-decoration-none position-relative fw-bold">Vimeo
+                  Videos</a>
+              </li>
+            </ul>
+            <div class="row mt-5">
+              <div class="col-4">
+                <div data-aos="zoom-in-up">
+                  <a href="./assets/img/casino.png" data-fancybox="gallery"><img src="./assets/img/casino.png" alt="logo" class="img-fluid object-fit-cover" width="100%" height="300px"></a>
+                </div>
+              </div>
+              <div class="col-4">
+                <div data-aos="zoom-in-up">
+                  <a href="./assets/img/sykling.png" data-fancybox="gallery"><img src="./assets/img/sykling.png" alt="logo" class="img-fluid object-fit-cover" width="100%" height="300px"></a>
+                </div>
+              </div>
+              <div class="col-4">
+                <div data-aos="zoom-in-up">
+                  <a href="./assets/img/netflix.png" data-fancybox="gallery"><img src="./assets/img/netflix.png" alt="logo" class="img-fluid object-fit-cover" width="100%" height="300px"></a>
+                </div>
+              </div>
+            </div>
+            <div class="row mt-5">
+              <div class="col-4">
+                <div data-aos="zoom-in-up">
+                  <a href="./assets/img/prime.png" data-fancybox="gallery"><img src="./assets/img/prime.png" alt="logo" class="img-fluid object-fit-cover" width="100%" height="300px"></a>
+                </div>
+              </div>
+              <div class="col-4">
+                <div data-aos="zoom-in-up">
+                  <a href="./assets/img/grosri-stor.png" data-fancybox="gallery"><img src="./assets/img/grosri-stor.png" alt="logo" class="img-fluid object-fit-cover" width="100%" height="300px"></a>
+                </div>
+              </div>
+              <div class="col-4">
+                <div data-aos="zoom-in-up">
+                  <a href="./assets/img/sanbox.png" data-fancybox="gallery"><img src="./assets/img/sanbox.png" alt="logo" class="img-fluid object-fit-cover" width="100%" height="300px"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div>
+      <div class="img-prt">
+        <div class="container">
+          <h1 class="text-center text-white fw-bold">Interested in working with me?</h1>
+          <div class="mt-5 d-flex justify-content-center">
+            <a href="#footer"><button class="btn py-3 px-5 bg-success fw-bold">Hire Me!</button></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="section-bk">
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-6">
+            <div data-aos="fade-right">
+              <div class="mb-4">
+                <span class="fs-5 text-muted bg-success p-1 text-white bg-opacity-75">FAQ</span>
+                <h1 class="mt-3 fw-bold">Have any questions?</h1>
+                <div class="mt-5">
+                  <div class="accordion accordion-flush" id="accordionFlushExample">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                          Who are you?
+                        </button>
+                      </h2>
+                      <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                          I’m Shrey, a passionate full-stack developer learning modern
+                          technologies to build smart web solutions.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                          What skills do you have?
+                        </button>
+                      </h2>
+                      <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">HTML, CSS, JavaScript, Bootstrap, Firebase,
+                          Figma, and I’m learning React & backend too.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                          How can you help me?
+                        </button>
+                      </h2>
+                      <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">I can design and develop clean, responsive
+                          websites tailored for businesses or personal branding.</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                          Do you work on freelance projects?
+                        </button>
+                      </h2>
+                      <div id="flush-collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Yes! I’m open to freelance opportunities.
+                          Contact me via the form or email.</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+                          Which tools do you use?
+                        </button>
+                      </h2>
+                      <div id="flush-collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Visual Studio Code, Canva, Figma, GitHub,
+                          Firebase, and Google Tools.</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapsesix" aria-expanded="false" aria-controls="flush-collapsesix">
+                          Are you available for remote work?
+                        </button>
+                      </h2>
+                      <div id="flush-collapsesix" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body">Yes, I’m available remotely and ready to
+                          collaborate globally.</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div data-aos="fade-left">
+              <div class="text-center mt-5">
+                <img src="./assets/img/faq.png" alt="faq logo">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="client-speak">
+    <div class="bk-section">
+      <div class="container">
+        <div class="text-center mt-5">
+          <span class="fs-5 text-muted bg-success p-1 text-white bg-opacity-75">Client Speak</span>
+          <h1 class="mt-3 fw-bold">What Some of my Clients Say</h1>
+          <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+            <div class="swiper mySwiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="swiper-slide text-center p-4 row flex-column">
+                    <div>
+                      <img src="./assets/img/man.jpg" alt="Client 1" style="width:60px; height:60px; border-radius:50%; object-fit:cover;" class="mb-3 mx-auto d-block">
+                      <h4 class="fw-bold mb-0">Ravi Mehta</h4>
+                      <p class="text-muted">Mumbai, India</p>
+                    </div>
+                    <p class="fst-italic">
+                      “Shrey transformed our vision into a beautiful and functional website. The
+                      UI is sleek and user-friendly.
+                      Communication was smooth, and he delivered everything before the deadline.”
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide text-center p-4 row flex-column">
+                    <div>
+                      <img src="./assets/img/vuman.jpg" alt="Client 2" style="width:60px; height:60px; border-radius:50%; object-fit:cover;" class="mb-3 mx-auto d-block">
+                      <h4 class="fw-bold mb-0">Anjali Sharma</h4>
+                      <p class="text-muted">Delhi, India</p>
+                    </div>
+                    <p class="fst-italic">
+                      “Professional, skilled, and reliable! Shrey brought creative ideas that
+                      enhanced our brand’s online presence.
+                      We’re incredibly happy with the final result and would definitely hire
+                      again.”
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide text-center p-4 row flex-column">
+                    <div>
+                      <img src="./assets/img/man1.jpg" alt="Client 3" style="width:60px; height:60px; border-radius:50%; object-fit:cover;" class="mb-3 mx-auto d-block">
+                      <h4 class="fw-bold mb-0">Mohammad Irfan</h4>
+                      <p class="text-muted">Hyderabad, India</p>
+                    </div>
+                    <p class="fst-italic">
+                      “Shrey handled our e-commerce site development with great professionalism.
+                      The loading speed,
+                      responsiveness, and backend management are all top-notch. Excellent
+                      experience throughout.”
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide text-center p-4 row flex-column">
+                    <div>
+                      <img src="./assets/img/vuman1.avif" alt="Client 4" style="width:60px; height:60px; border-radius:50%; object-fit:cover;" class="mb-3 mx-auto d-block">
+                      <h4 class="fw-bold mb-0">Priya Desai</h4>
+                      <p class="text-muted">Ahmedabad, India</p>
+                    </div>
+                    <p class="fst-italic">
+                      “Highly creative and dedicated to quality work. Shrey gave our website a
+                      modern touch while keeping
+                      the user experience simple. Great support even after project completion.”
+                    </p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="swiper-slide text-center p-4 row flex-column">
+                    <div>
+                      <img src="./assets/img/man2.webp" alt="Client 5" style="width:60px; height:60px; border-radius:50%; object-fit:cover;" class="mb-3 mx-auto d-block">
+                      <h4 class="fw-bold mb-0">Rahul Verma</h4>
+                      <p class="text-muted">Pune, India</p>
+                    </div>
+                    <p class="fst-italic">
+                      “One of the best developers we’ve worked with. Shrey understood our goals
+                      and delivered a responsive,
+                      elegant website that met all our expectations. Truly a pleasure to
+                      collaborate with him.”
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-g">
+      <div class="container">
+        <div class="row">
+          <div class="col-6">
+            <div>
+              <div>
+                <h1 class="mt-5 fw-bold">
+                  Let's get in touch
+                </h1>
+                <span class="mt-4 fw-bold">I enjoy discussing new projects and design challenges. Please
+                  share as much info, as possible so we can get the most out of our first
+                  catch-up.</span>
+                <h4 class="mt-5 fw-bold">Living In:</h4>
+                <span class="fw-bold fs-5">30 Shacham street, Los Angeles, USA.</span>
+                <br>
+                <h4 class="mt-3 fw-bold d-inline">Call:</h4>
+                <span class="fw-bold fs-5 d-inline">(+91)799 080 9816</span>
+                <div class="my-5">
+                  <a href="" class="onlin-b text-secondary g-3 fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Twitter"><i class="ri-twitter-fill"></i>
+                  </a>
+                  <a href="" class="onlin-bd text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Facebook"><i class="ri-facebook-circle-fill"></i>
+                  </a>
+                  <a href="" class="onlin-in text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Instagram"><i class="ri-instagram-line"></i>
+                  </a>
+                  <a href="https://github.com/" class="onlin-g text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Github"><i class="ri-github-fill"></i>
+                  </a>
+                  <a href="https://dribbble.com/" class="onlin-d text-secondary fs-3 text-decoration-none" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip" data-bs-title="Dribbble"><i class="ri-dribbble-fill"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div>
+              <h1>
+                Estimate your Project?
+              </h1>
+              <div class="my-5">
+                <div>
+                </div>
+                <form>
+                  <div class="my-4">
+                    <label for="name" class="fw-bold">What is Your Name:</label>
+                    <input type="text" class="form-control bg-transparent border-0 border-bottom border border-black" id="name">
+                  </div>
+                  <div class="mb-4">
+                    <label for="email" class="fw-bold">Your Email Address:</label>
+                    <input type="email" class="form-control bg-transparent border-0 border-bottom border border-black" id="email">
+                  </div>
+                  <div class="mb-4">
+                    <label for="message" class="fw-bold">How can I Help you:</label>
+                    <textarea class="form-control bg-transparent border-0 border-bottom border border-black" id="message" rows="4"></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-dark py-1 px-3 fw-bold fs-6">
+                    Send <i class="ri-arrow-right-line"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="bg-dark">
+      <div class="container">
+        <div class="row">
+          <div class="py-5">
+            <samp class="fw-bold text-white fs-5 ">Copyright © 2025 <a href="#home" class="text-info">shrey</a>. All Rights Reserved.</samp>
+            <samp class="fw-bold text-white ms-5 fs-5">Designed by <a href="https://harnishdesign.net/" class="text-info">Shrey Design</a></samp>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.1/jquery.min.js'></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+  </script>
+
+  <script>
+    // Hide loader when page is fully loaded
+    window.addEventListener("load", function() {
+      const loader = document.getElementById("loader");
+      loader.style.opacity = "0";
+      loader.style.transition = "opacity 5s ease";
+      setTimeout(() => {
+        loader.style.display = "none";
+      }, 1000);
+    });
+  </script>
+
+  <script>
+    AOS.init();
+  </script>
+
+  <script>
+    const words = ["DEVELOPER", "HTML EXPERT", "CSS EXPERT", "RESPONSIVE DESIGNER"];
+    let wordIndex = 0;
+    let charIndex = 0;
+    let currentWord = '';
+    let isDeleting = false;
+    const typedText = document.getElementById("typed-text");
+
+    function type() {
+      if (wordIndex >= words.length) wordIndex = 0;
+      currentWord = words[wordIndex];
+
+      if (isDeleting) {
+        charIndex--;
+        typedText.textContent = currentWord.substring(0, charIndex);
+      } else {
+        charIndex++;
+        typedText.textContent = currentWord.substring(0, charIndex);
+      }
+
+      let typeSpeed = isDeleting ? 80 : 150;
+
+      if (!isDeleting && charIndex === currentWord.length) {
+        typeSpeed = 1000;
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex++;
+        typeSpeed = 300;
+      }
+
+      setTimeout(type, typeSpeed);
+    }
+
+    document.addEventListener("DOMContentLoaded", type);
+  </script>
+
+  <!-- Back to Top Button Script -->
+  <script src="./assets/js/back-to-top.js"></script>
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+  <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 200) {
+        backToTop.style.display = "block";
+        setTimeout(() => {
+          backToTop.style.opacity = "1";
+        }, 10);
+      } else {
+        backToTop.style.opacity = "0";
+        setTimeout(() => {
+          backToTop.style.display = "none";
+        }, 400); // Wait for fade-out transition
+      }
+    });
+
+    // Smooth Scroll to Top
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
+</body>
+
+</html>
